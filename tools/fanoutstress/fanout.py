@@ -20,6 +20,8 @@ With a sixth argument, CPU and allocation profiles are saved beside the log.
 """
 import http.server, os, re, shutil, socketserver, subprocess, sys, threading, time
 
+import utils.transport
+import utils.session
 binary, stresser = sys.argv[1], sys.argv[2]
 label = sys.argv[3] if len(sys.argv) > 3 else "run"
 rate = int(sys.argv[4]) if len(sys.argv) > 4 else 5000
